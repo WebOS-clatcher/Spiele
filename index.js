@@ -61,5 +61,6 @@ class Games extends Layer {
 
 manager.registerLayer({
     layer: new Games(),
-    where: options.layerVisibility.both
+    where: options.layerVisibility.both,
+	type: options.layerType.app
 });
